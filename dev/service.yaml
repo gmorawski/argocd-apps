@@ -5,6 +5,6 @@ metadata:
 spec:
   ports:
     - port: 9090
-  selector:
-    app: linkding
-  type: ClusterIP
+    protocol: TCP
+    targetPort: 8080
+    
